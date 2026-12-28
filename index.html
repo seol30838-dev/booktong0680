@@ -202,6 +202,14 @@ body { font-family:'Noto Sans KR', sans-serif; background:#fff; color:#1a1a2e; l
 .step-info h4 { font-size:15px; font-weight:800; color:#0D1B4B; margin-bottom:3px; }
 .step-info p  { font-size:13px; color:#6B7280; line-height:1.5; word-break:keep-all; text-wrap:balance; }
 @media(max-width:600px){ .step-info p br { display:none; } }
+@media(max-width:600px){
+  body, p, li, h1, h2, h3, h4, .sec-desc { word-break:keep-all; overflow-wrap:break-word; }
+  h1, h2, h3, h4, .quote-text { text-wrap:balance; }
+  p, li { text-wrap:pretty; }
+  .feat-card { display:grid !important; grid-template-columns:44px 1fr; column-gap:14px; row-gap:4px; align-items:start; }
+  .feat-card .feat-icon { grid-row:1 / span 2; }
+  .feat-card h3, .feat-card p { grid-column:2; margin:0; }
+}
 
 /* ── 수업 사진 ── */
 .photo-strip {
@@ -785,7 +793,7 @@ footer strong { color:#fff; font-size:15px; }
       </svg>
       <ul class="lesson-steps">
         <li class="lesson-step"><div class="step-dot s1">5분</div><div class="step-info"><h4>읽기 준비</h4><p>성공확인, 안구운동으로 읽기 훈련을 위한 준비 시간을 가집니다</p></div></li>
-        <li class="lesson-step"><div class="step-dot s3">30분</div><div class="step-info"><h4>정독 훈련</h4><p>활자 인지 능력 극대화, 문학·비문학 지문으로 교과 연계<br>통합 독해 훈련</p></div></li>
+        <li class="lesson-step"><div class="step-dot s3">30분</div><div class="step-info"><h4>정독 훈련</h4><p>활자 인지 능력 극대화, 문학·비문학 지문으로 교과 연계 <br>통합 독해 훈련</p></div></li>
         <li class="lesson-step"><div class="step-dot s4">25분</div><div class="step-info"><h4>탐구 독서</h4><p>읽고 찾고 쓰는 워크북으로 근거를 갖춘 구조적인 글쓰기를 훈련하며 글의 총체적 이해 능력 향상</p></div></li>
       </ul>
     </div>
