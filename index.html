@@ -90,6 +90,10 @@ body { font-family:'Noto Sans KR', sans-serif; background:#fff; color:#1a1a2e; l
   display:inline-block; margin-bottom:36px;
 }
 .hero-btns { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; }
+.hero .center-name { margin-bottom:16px; }
+.hero-trust { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; max-width:560px; margin:0 auto 32px; }
+.hero-trust span { font-size:13px; font-weight:600; color:#fff; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.3); border-radius:20px; padding:5px 13px; word-break:keep-all; }
+@media(max-width:600px){ .hero-trust { gap:6px; margin-bottom:24px; } .hero-trust span { font-size:11.5px; padding:4px 10px; } }
 .btn-main {
   background:#fff; color:#1565C0;
   font-size:16px; font-weight:800;
@@ -708,10 +712,11 @@ footer strong { color:#fff; font-size:15px; }
 
 <!-- 히어로 -->
 <header class="hero">
-  <div class="hero-badge">⭐ 문해력 + 서술력 · 통합 문해력 학원</div>
+  <div class="hero-badge">⭐ 읽기부터 쓰기까지 · 통합 문해력 학원</div>
   <h1>책<em>으로</em> 통하는<br><span class="hl">아이들</span></h1>
   <p class="sub">읽는 힘이 자라는 순간, 모든 공부가 달라집니다.</p>
   <div class="center-name">책통클럽 쌍용더플래티넘부평센터</div>
+  <div class="hero-trust"><span>Since 2001</span><span>특허받은 정독법 교재</span><span>1:1 맞춤 수업</span><span>레벨 진단 테스트</span></div>
   <div class="hero-btns">
     <a href="javascript:void(0)" onclick="openQR()" class="btn-main">📝 무료 체험 신청하기</a>
     <a href="https://blog.naver.com/booktong0680" target="_blank" class="btn-outline">블로그 보기 →</a>
