@@ -110,6 +110,9 @@ body { font-family:'Noto Sans KR', sans-serif; background:#fff; color:#1a1a2e; l
   text-decoration:none; transition:background .2s;
 }
 .btn-outline:hover { background:rgba(255,255,255,.1); }
+.btn-blog { background:#03C75A; color:#fff; border:2px solid #fff; font-size:16px; font-weight:800; padding:14px 32px; border-radius:30px; text-decoration:none; box-shadow:0 4px 20px rgba(0,0,0,.2); transition:transform .2s, box-shadow .2s; }
+.btn-blog:hover { transform:translateY(-2px); box-shadow:0 8px 28px rgba(0,0,0,.28); }
+@media(max-width:600px){ .btn-blog { font-size:15px; padding:13px 28px; width:100%; max-width:280px; text-align:center; } }
 
 /* ── 공통 섹션 ── */
 .sec { padding:72px 24px; }
@@ -719,7 +722,7 @@ footer strong { color:#fff; font-size:15px; }
   <div class="hero-trust"><span>Since 2001</span><span>특허받은 정독법 교재</span><span>1:1 맞춤 수업</span><span>레벨 진단 테스트</span></div>
   <div class="hero-btns">
     <a href="javascript:void(0)" onclick="openQR()" class="btn-main">📝 무료 체험 신청하기</a>
-    <a href="https://blog.naver.com/booktong0680" target="_blank" class="btn-outline">블로그 보기 →</a>
+    <a href="https://blog.naver.com/booktong0680" target="_blank" class="btn-blog">📖 블로그 보기 →</a>
   </div>
 </header>
 
